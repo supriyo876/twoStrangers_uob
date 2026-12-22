@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-white text-neutral-900 antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Keep the single input field free of the browser's default blue glow */
+  input:focus,
+  textarea:focus,
+  button:focus {
+    outline: none;
+  }
+}
+
+@layer components {
+  /* Primary button — the only place the blue accent shows up as a fill */
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-accent px-5 py-2.5
+           text-sm font-medium text-white transition
+           hover:bg-blue-700 active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  /* Quiet button — greys only */
+  .btn-quiet {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-neutral-200
+           bg-white px-4 py-2 text-sm font-medium text-neutral-600 transition
+           hover:border-neutral-300 hover:text-neutral-900 active:scale-[0.99]
+           disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .field {
+    @apply w-full rounded-2xl border border-neutral-200 bg-white px-4 py-3 text-[15px]
+           text-neutral-900 placeholder:text-neutral-400 transition
+           focus:border-accent focus:ring-2 focus:ring-accent/15;
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-neutral-200 px-2.5 py-1
+           text-[11px] font-medium text-neutral-500;
+  }
+}
+
+/* Slim, unobtrusive scrollbar for the message list */
+.scroll-slim {
+  scrollbar-width: thin;
+  scrollbar-color: #e5e5e5 transparent;
+}
+.scroll-slim::-webkit-scrollbar {
+  width: 6px;
+}
+.scroll-slim::-webkit-scrollbar-thumb {
+  background-color: #e5e5e5;
+  border-radius: 9999px;
+}
+.scroll-slim::-webkit-scrollbar-track {
+  background: transparent;
+}
