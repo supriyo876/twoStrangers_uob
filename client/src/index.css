@@ -12,7 +12,7 @@
   }
 
   body {
-    background-color: #fff;
+    background-color: #d7d2e0;
     color: #171717;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -27,7 +27,7 @@
   }
 
   button:focus-visible {
-    outline: 2px solid #2563eb;
+    outline: 2px solid #072058;
     outline-offset: 2px;
   }
 }
@@ -42,7 +42,7 @@
     border-radius: 9999px;
     background-color: var(--color-accent);
     padding: 0.625rem 1.25rem;
-    color: #fff;
+    color: #1a0433;
     font-size: 0.875rem;
     font-weight: 500;
     transition: all 150ms;
